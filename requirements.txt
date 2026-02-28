@@ -22,6 +22,9 @@ pybloom-live>=4.0.0
 datasets>=2.16.0
 huggingface-hub>=0.20.0
 
+# Tokenization
+tokenizers>=0.14.0
+
 # Tracking
 wandb>=0.16.0
 
